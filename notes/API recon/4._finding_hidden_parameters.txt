@@ -1,0 +1,11 @@
+Finding hidden parameters
+
+When you're doing API recon, you may find undocumented parameters that the API supports.
+You can attempt to use these to change the application's behavior. 
+Burp includes numerous tools that can help you identify hidden parameters:
+
+1. Burp Intruder enables you to automatically discover hidden parameters, 
+   using a wordlist of common parameter names to replace existing parameters or add new parameters.
+2. The Param miner BApp enables you to automatically guess up to 65,536 param names per request.
+3. The Content discovery tool enables you to discover content that isn't linked from visible content 
+   that you can browse to, including parameters.
