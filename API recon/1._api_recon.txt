@@ -1,0 +1,9 @@
+API recon
+identify API endpoints
+determine how to interact with them
+
+find out following information:
+
+- The input data the API processes, including both compulsory and optional parameters.
+- The types of requests the API accepts, including supported HTTP methods and media formats.
+- Rate limits and authentication mechanisms.

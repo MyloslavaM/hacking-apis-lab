@@ -1,0 +1,47 @@
+Identifying API endpoints
+
+You can use Burp Scanner to crawl the application,
+While browsing the application, look for patterns that suggest API endpoints in the URL structure, such as /api/
+Also look out for JavaScript files. 
+These can contain references to API endpoints that you haven't triggered directly via the web browser.
+===========
+
+Interacting with API endpoints
+
+identified API endpoints 
+interact with them using Burp Repeater and Burp Intruder =>
+observe the API's behavior, 
+how the API responds to changing the HTTP method and media type.
+===========
+
+Identifying supported HTTP methods
+
+OPTIONS - Retrieves information on the types of request methods that can be used on a resource.
+
+An API endpoint may support different HTTP methods. 
+It's therefore important to test all potential methods when you're investigating API endpoints. 
+This may enable you to identify additional endpoint functionality, opening up more attack surface.
+===========
+
+Identifying supported content types
+
+API endpoints often expect data in a specific format.
+Changing the content type may enable you to:
+
+Trigger errors that disclose useful information.
+1. Bypass flawed defenses.
+2. Take advantage of differences in processing logic. 
+3. For example, an API may be secure when handling JSON data 
+   but susceptible to injection attacks when dealing with XML.
+===========
+
+Using Intruder to find hidden endpoints
+
+Once you have identified some initial API endpoints, you can use Intruder to uncover hidden endpoints. 
+For example, consider a scenario where you have identified the following API endpoint for updating user information:
+
+PUT /api/user/update
+
+To identify hidden endpoints, you could use Burp Intruder to find other resources with the same structure. 
+For example, you could add a payload to the /update position of the path with a list of other common functions, 
+such as delete and add

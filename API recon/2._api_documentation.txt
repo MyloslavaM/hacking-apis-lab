@@ -1,0 +1,40 @@
+API documentation
+
+human-readable
+Human-readable documentation is designed for developers to understand how to use the API.
+
+machine-readable
+Machine-readable documentation is designed to be processed 
+by software for automating tasks like API integration and validation.
+in JSON or XML format
+====
+
+Discovering API documentation
+
+Even if API documentation isn't openly available, 
+you may still be able to access it by browsing applications that use the API.
+To do this, you can use Burp Scanner to crawl the API.
+
+You can also browse applications manually 
+
+End points example:
+/api
+/swagger/index.html
+/openapi.json
+
+For example, if you identify the resource endpoint /api/swagger/v1/users/123, 
+then you should investigate the following paths:
+/api/swagger/v1
+/api/swagger
+/api
+===========
+
+Using machine-readable documentation
+
+You can use Burp Scanner to crawl and audit OpenAPI documentation, 
+or any other documentation in JSON or YAML format. You can also parse OpenAPI documentation 
+using the OpenAPI Parser BApp.
+
+You may also be able to use a specialized tool to test the documented endpoints, such as Postman or SoapUI.
+===========
+
