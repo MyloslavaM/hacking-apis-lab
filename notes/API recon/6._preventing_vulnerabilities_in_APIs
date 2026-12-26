@@ -1,0 +1,11 @@
+Preventing vulnerabilities in APIs
+When designing APIs, make sure that security is a consideration from the beginning. 
+In particular, make sure that you:
+
+1. Secure your documentation
+2. Ensure your documentation is kept up to date 
+3. Apply an allowlist of permitted HTTP methods
+4. Validate that the content type is expected for each request or response.
+5. Use generic error messages to avoid giving away information
+6. Use protective measures on all versions of your API, not just the current production version.
+
